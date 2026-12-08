@@ -52,7 +52,7 @@ Bank-Loan-Management-Analysis/
 ├── 01_create_database.sql
 ├── 02_create_tables.sql
 ├── 03_insert_data.sql
-├── 05_advanced_queries.sql
-├── 06_views.sql
-├── 07_procedures.sql
+├── 04_advanced_queries.sql
+├── 05_views.sql
+├── 06_procedures.sql
 └── README.md
